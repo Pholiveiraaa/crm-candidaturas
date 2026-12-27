@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM de Candidaturas | Paulo Henrique de Oliveira</title>
+<meta property="og:title" content="CRM de Candidaturas">
+<meta property="og:description" content="CRM pessoal para operar um funil de processos: kanban, linha do tempo, alertas de prazo e BI embutido, interligado ao Excel e ao Power BI. 41 processos e 60 movimentações.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://pholiveiraaa.github.io/crm-candidaturas/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pholiveiraaa.github.io/crm-candidaturas/og-image.png">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#0d1526; color:#e8edf5; font-family:'Segoe UI', Arial, sans-serif; line-height:1.55; }
+  .wrap { max-width:980px; margin:0 auto; padding:32px 20px 48px; }
+  .kicker { color:#5b9dff; font-size:13px; letter-spacing:2px; text-transform:uppercase; }
+  h1 { font-size:34px; margin:6px 0 4px; }
+  .sub { color:#a9b7cc; font-size:16px; margin-bottom:22px; }
+  h2 { font-size:20px; margin:30px 0 10px; color:#fff; border-left:4px solid #2f7df6; padding-left:10px; }
+  p { color:#c7d2e4; margin-bottom:10px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:18px 0 6px; }
+  .kpi { background:#131f38; border:1px solid #22355a; border-radius:10px; padding:16px 12px; text-align:center; }
+  .kpi b { display:block; font-size:26px; color:#fff; }
+  .kpi span { font-size:12.5px; color:#93a5c0; text-transform:uppercase; letter-spacing:1px; }
+  .flow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:12px 0; }
+  .step { background:#16263f; border:1px solid #2a4a7f; border-radius:8px; padding:8px 12px; font-size:14px; }
+  .arrow { color:#5b9dff; font-weight:bold; }
+  .board { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:14px 0 6px; }
+  .col { background:#101c33; border:1px solid #22355a; border-radius:10px; padding:12px; min-height:150px; }
+  .col h3 { font-size:13px; text-transform:uppercase; letter-spacing:1px; color:#8fb8ff; margin-bottom:10px; }
+  .card { background:#182a4a; border:1px solid #2a4a7f; border-radius:8px; padding:10px; margin-bottom:8px; font-size:13.5px; color:#dbe7fa; }
+  .card small { display:block; color:#93a5c0; margin-top:3px; }
+  .cap { font-size:13px; color:#93a5c0; margin-bottom:14px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
+  .chip { background:#1b2c4d; color:#cfe1ff; border-radius:20px; padding:5px 12px; font-size:13.5px; }
+  ul { margin:6px 0 10px 20px; color:#c7d2e4; }
+  li { margin-bottom:5px; }
+  .foot { margin-top:36px; padding-top:16px; border-top:1px solid #22355a; color:#7e90ad; font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Projeto de portfólio · CRM e BI</div>
+  <h1>CRM de Candidaturas</h1>
+  <div class="sub">Paulo Henrique de Oliveira · Analista de Inteligência Comercial e BI</div>
+
+  <p>Planilha guarda registro. CRM opera processo. Este projeto nasceu dessa diferença: transformar o acompanhamento de candidaturas em uma operação com funil, histórico, responsáveis, prazos e alerta antes do processo esfriar.</p>
+  <p>O CRM é a camada de operação. O BI de Recolocação, projeto irmão, é a camada de análise. O Excel faz a ponte entre os dois: atualizou a base, atualizou tudo, sem digitar a mesma informação em três lugares.</p>
+
+  <div class="kpis">
+    <div class="kpi"><b>41</b><span>processos acompanhados</span></div>
+    <div class="kpi"><b>28</b><span>ativos</span></div>
+    <div class="kpi"><b>13</b><span>encerrados</span></div>
+    <div class="kpi"><b>60</b><span>movimentações no histórico</span></div>
+    <div class="kpi"><b>79%</b><span>aderência média</span></div>
+    <div class="kpi"><b>15 de 23</b><span>acima da régua de 80%</span></div>
+  </div>
+
+  <h2>Como opera</h2>
+  <div class="board" aria-label="Ilustração do funil do CRM">
+    <div class="col"><h3>Aplicada</h3><div class="card">Processo registrado<small>aderência e plataforma</small></div><div class="card">Próximo passo definido<small>prazo visível</small></div></div>
+    <div class="col"><h3>Em análise</h3><div class="card">Contato identificado<small>recrutador, gestor ou indicação</small></div></div>
+    <div class="col"><h3>Teste / avaliação</h3><div class="card">Prazo em destaque<small>alerta antes do vencimento</small></div></div>
+    <div class="col"><h3>Entrevista</h3><div class="card">Linha do tempo completa<small>cada movimento registrado</small></div></div>
+    <div class="col"><h3>Encerrada</h3><div class="card">Desfecho classificado<small>aprendizado para o funil</small></div></div>
+  </div>
+  <div class="cap">Ilustração do desenho do funil. Empresas, contatos e detalhes dos processos ficam fora da página pública.</div>
+
+  <ul>
+    <li><b>Kanban do funil</b>, com mudança de etapa registrada automaticamente no histórico.</li>
+    <li><b>Detalhe por processo</b>: dados, contato e linha do tempo em ordem cronológica.</li>
+    <li><b>Precisa de atenção</b>: processos parados há 7 dias ou mais, prazos vencidos e vencimentos dos próximos 7 dias no topo.</li>
+    <li><b>BI embutido</b>: indicadores e gráficos calculados dos dados vivos do próprio CRM.</li>
+    <li><b>Exportação para Excel</b> na estrutura exata que o Power BI lê, com tabelas nomeadas.</li>
+  </ul>
+
+  <h2>Interconexão</h2>
+  <div class="flow">
+    <span class="step">CRM opera</span><span class="arrow">→</span>
+    <span class="step">Excel guarda a base</span><span class="arrow">→</span>
+    <span class="step">Power BI analisa</span><span class="arrow">→</span>
+    <span class="step">Decisão volta ao CRM</span>
+  </div>
+  <p>As tabelas nomeadas do Excel são o contrato entre as três camadas. O CRM gera a base, o Power BI atualiza a partir dela e a visão de BI dentro do CRM mostra os mesmos números. Uma fonte, três leituras.</p>
+  <p>Projeto irmão: <a href="https://pholiveiraaa.github.io/bi-recolocacao/" style="color:#5b9dff">BI de Recolocação, a camada de análise</a>.</p>
+
+  <h2>Técnicas aplicadas</h2>
+  <div class="chips">
+    <span class="chip">Gestão de funil</span><span class="chip">Inteligência Comercial</span>
+    <span class="chip">Business Intelligence</span><span class="chip">Excel</span>
+    <span class="chip">Power BI</span><span class="chip">Indicadores e alertas</span>
+    <span class="chip">Auditoria de dados</span>
+  </div>
+
+  <div class="foot">Projeto pessoal de portfólio. Dados apresentados de forma agregada; empresas, contatos e detalhes de processos foram omitidos propositalmente. Construído e auditado em dezembro de 2026.</div>
+</div>
+</body>
+</html>
